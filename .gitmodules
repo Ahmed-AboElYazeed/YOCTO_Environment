@@ -1,0 +1,15 @@
+[submodule "meta-openembedded"]
+	path = meta-openembedded
+	url = https://github.com/openembedded/meta-openembedded
+[submodule "meta-raspberrypi"]
+	path = meta-raspberrypi
+	url = https://github.com/agherzan/meta-raspberrypi.git
+[submodule "poky"]
+	path = poky
+	url = https://github.com/yoctoproject/poky.git
+[submodule "meta-qt6"]
+	path = meta-qt6
+	url = git://code.qt.io/yocto/meta-qt6.git
+[submodule "meta-myapp"]
+	path = meta-myapp
+	url = git@github.com:Ahmed-AboElYazeed/meta-myapp.git
